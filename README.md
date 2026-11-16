@@ -1,7 +1,7 @@
 # Homebrew tap
 
 ```sh
-brew install --cask Ash20pk/tap/agentrm
+brew trust ash20pk/tap && brew install --cask ash20pk/tap/agentrm
 ```
 
 | Cask | What |
